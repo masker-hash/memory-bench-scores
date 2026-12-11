@@ -1,5 +1,20 @@
 {
- "count": 0,
- "items": [],
- "updated": ""
+ "count": 1,
+ "items": [
+  {
+   "at1": 56.5,
+   "at3": 87.1,
+   "author": "masker-hash",
+   "created": "2026-12-11T03:59:23Z",
+   "fp": "188e519c1c2f2a31",
+   "hit": 35,
+   "issue": 1,
+   "lib": "118 条语料 / 向量 bge-small-zh / 后端 sqlite-vec / 权重 vector1.0 fts0.95 like0.6",
+   "n": 62,
+   "name": "Z.mnemo 默认配置",
+   "note": "作者自己的库，第一次跑通",
+   "ver": ""
+  }
+ ],
+ "updated": "2026-12-11T04:01:38Z"
 }
