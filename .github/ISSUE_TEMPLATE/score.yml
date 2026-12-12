@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        页面右下角「上传这次成绩」会直接带好这些内容，不用手填。
-        自己填也可以：数字照页面抄，**别改字段名**。
+        页面右下角「生成成绩单，贴到公开榜」会直接带好这些内容，不用手填。
+        自己填也可以：数字照页面抄，**别改字段名**。题量四档：12 / 62 / 78 / 92，不同题量分组排。
 
   - type: input
     id: lib
@@ -40,8 +40,8 @@ body:
     id: n
     attributes:
       label: 题数
-      description: 12 / 62 / 74
-      placeholder: "62"
+      description: 12 / 62 / 78 / 92
+      placeholder: "78"
     validations:
       required: true
 
@@ -58,8 +58,8 @@ body:
     id: fp
     attributes:
       label: 题库指纹
-      description: 页面底部那串 16 位字母数字（例如 80a16ddce7aa4b3a）
-      placeholder: "80a16ddce7aa4b3a"
+      description: 页面底部那串 16 位字母数字（当前题库是 06577d22d916335a）
+      placeholder: "06577d22d916335a"
     validations:
       required: false
 
