@@ -58,10 +58,10 @@ body:
     id: fp
     attributes:
       label: 题库指纹
-      description: 页面底部那串 16 位字母数字（当前题库是 06577d22d916335a）
+      description: 必填。页面底部那串 16 位字母数字（当前题库是 06577d22d916335a），没有它不收
       placeholder: "06577d22d916335a"
     validations:
-      required: false
+      required: true
 
   - type: input
     id: libcfg

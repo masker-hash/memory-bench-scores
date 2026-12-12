@@ -231,9 +231,11 @@ def main():
         bad.append("分数和命中数对不上：%d/%d = %.1f%%，写的是 %s%%" % (hit, n, hit / n * 100, at1))
     if at3 is not None and at1 is not None and at1 > at3 + 0.01:
         bad.append("@1（%s%%）不可能高于 @3（%s%%）" % (at1, at3))
-    if fp and fp not in FP_OK:
+    if not fp:
+        bad.append("没写题库指纹。指纹是核对「我们考的是同一套题」的唯一凭据，页面会自动填，别删这一段")
+    elif fp not in FP_OK:
         bad.append("题库指纹对不上（%s）。说明题目被改过，或者页面是旧的——换成最新的题库页面重跑一次" % fp)
-    elif fp and fp not in FP_FREE and n and FP_VER[fp][1] != int(n):
+    elif fp not in FP_FREE and n and FP_VER[fp][1] != int(n):
         bad.append("指纹和题数对不上：这个指纹是 %d 题口径的，你写的是 %d 题" % (FP_VER[fp][1], int(n)))
 
     items = [it for it in load() if int(it.get("issue") or 0) != number]
